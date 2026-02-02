@@ -1,0 +1,46 @@
+project:
+  type: website
+
+website:
+  title: "Alec Wick"
+  search: false
+  navbar:
+    title: false
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: phd-interests.qmd
+        text: PhD Interests
+    right:
+      - text: Resume
+        href: https://raw.githubusercontent.com/alecwick/Professional-Documents/main/Alec%20Wick%20FAU%20Resume%20-%20Professional%20PhD%20Computer%20Science.pdf
+        target: _blank
+      - icon: linkedin
+        href: https://www.linkedin.com/in/alecwick/
+        aria-label: LinkedIn
+        target: _blank
+      - icon: github
+        href: https://github.com/alecwick
+        aria-label: GitHub
+        target: _blank
+      - icon: envelope
+        href: mailto:alecwick4@gmail.com
+        aria-label: Email
+  body-header: |
+    <div id="vanta-bg"></div>
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    include-in-header:
+      - text: |
+          <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    include-after-body:
+      - text: |
+          <script src="vanta.waves.min.js"></script>
+          <script src="vanta-init.js"></script>

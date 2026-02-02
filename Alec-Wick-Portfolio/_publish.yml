@@ -1,0 +1,4 @@
+- source: project
+  quarto-pub:
+    - id: aaa9bc36-d3be-4e5f-bdd4-ed9aecbdb5bb
+      url: 'https://awick10.quarto.pub/awick10'

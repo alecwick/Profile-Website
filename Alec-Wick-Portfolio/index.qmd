@@ -1,0 +1,15 @@
+---
+title: ""
+pagetitle: ""
+---
+
+::: {.profile-section}
+
+![](Alec_Wick.jpg){.profile-photo}
+
+# Alec Wick
+
+Hello! I'm a data scientist with a passion for advanced technology. I work at [HDR](https://www.hdrinc.com) and lead exciting data and AI initiatives. This website serves as a portfolio of my prior research and highlights my interest in doctoral study at Florida Atlantic University. You can reach me at [alecwick4@gmail.com](mailto:alecwick4@gmail.com) or 402-278-2441.
+:::
+
+<div class="home-footer">Developed with Quarto</div>

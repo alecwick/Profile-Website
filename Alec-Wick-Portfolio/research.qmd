@@ -1,0 +1,69 @@
+---
+title: "Research"
+page-layout: full
+---
+
+:::: {.about-section}
+
+:::: {.about-row}
+:::: {.about-text}
+
+
+### Factors Influencing Trust in AI
+
+<p>As artificial intelligence becomes more integrated into decision making, trust remains a significant barrier to adoption. This study analyzes trust in AI across five domains including general use, employment, law enforcement, healthcare, and public policy. Correlation analysis and Random Forest models were used to identify factors most strongly associated with trust in AI decisions.  </p>
+
+<p><a href="https://raw.githubusercontent.com/alecwick/Factors-Influencing-Trust-In-AI/main/Factors%20Influencing%20Trust%20in%20AI.pdf" target="_blank">Download Report</a></p>
+::::
+
+:::: {.about-image}
+![](AI.jpg)
+::::
+
+::::
+
+:::: {.about-row .reverse}
+:::: {.about-image}
+![](Healthcare.jpg)
+::::
+:::: {.about-text}
+
+
+### Universal Healthcare Analysis
+
+<p>Oregon's state healthcare officials conducted an experiment aimed at assessing the impact of universal healthcare on residents. As part of this study, an analysis of patients' health was performed to predict their likelihood of requiring a visit to an emergency department within the upcoming year. The analysis involved the implementation of a logistic model to calculate binary probabilities.</p>
+
+<p><a href="https://raw.githubusercontent.com/alecwick/Universal-Healthcare-Analysis/main/Universal%20Healthcare%20Analysis.pdf" target="_blank">Download Report</a></p>
+
+::::
+::::
+
+:::: {.about-row}
+:::: {.about-text}
+### Seattle Collision Trends
+
+<p>The United States is witnessing a rapid increase in the number of drivers on the road. This study evaluates the evolution of vehicle collisions in Seattle, Washington, utilizing time series predictive forecasting. By considering variables such as collision type, location, severity, weather, and light conditions, the analysis aims to identify significant factors contributing to collisions. </p>
+
+<p><a href="https://raw.githubusercontent.com/alecwick/Seattle-Collision-Trends/main/Seattle%20Collision%20Trends.pdf" target="_blank">Download Report</a></p>
+
+::::
+:::: {.about-image}
+![](Seattle.jpg)
+::::
+::::
+
+:::: {.about-row .reverse}
+:::: {.about-image}
+![](Omaha_Police.jpg)
+::::
+:::: {.about-text}
+
+
+### Omaha Crime EDA
+
+<p>As the largest law enforcement agency in Nebraska, the Omaha Police Department (OPD) operates with an annual budget exceeding $160 million and a force of 900 employed police officers. Handling an average of over 50,000 calls annually, this analysis seeks to uncover criminal trends within the metro area and pinpoint regions with the highest frequency of reported incidents. </p>
+<p><a href="https://raw.githubusercontent.com/alecwick/Omaha-Crime-EDA/main/Omaha%20Crime%20EDA.pdf" target="_blank">Download Report</a></p>
+
+::::
+
+::::
