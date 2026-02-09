@@ -1,8 +1,16 @@
 ---
-title: "PhD Interests"
+title: "PhD Research Interest"
+page-layout: full
 ---
 
-## PhD Interests
+:::: {.phd-section}
 
-Add your PhD interests content here.
+<p>As a Data Scientist at <a href="https://www.hdrinc.com/" target="_blank">HDR</a>, a prominent engineering, architectural, and professional services firm, I have gained extensive experience working with advanced technologies, including large language models (LLMs).</p>
 
+<p>One increasingly common challenge I see is that while organizations are excited to deploy and utilize large language models, they often lack effective systems to detect when these models are underperforming or producing unreliable outputs. Based on meetings I've had with organizational leaders, they are excited about the potential of LLMs, but remain skeptical due to their "black box" nature and the lack of transparency in how outputs are generated. Like many organizations, including HDR, they have generative AI policies stating, "All AI-generated output must be reviewed for accuracy and quality. Employees are responsible for any AI-generated content they use." Although this policy is essential and should be followed, there is a significant opportunity for research into the application of frameworks that can identify situations in which an LLM may be generating outputs with uncertainty.</p>
+
+<p>For my doctoral research, I am interested in developing a framework that enable organizations to assess the reliability and uncertainty of LLM outputs and to determine when additional human oversight is required, particularly in agentic LLM systems. This research will examine how established LLM observability metrics, including output variability, self-consistency, and prompt sensitivity, can be utilized within organizations to support reliable and trustworthy agentic LLM deployments.</p>
+
+<p>My academics, research background, and professional experience as a Data Scientist have prepared me to pursue this research. Academically, I have completed several advanced data science courses and developed a strong understanding of how LLMs are trained, fine-tuned, and deployed. I have also conducted research on factors that influence trust in AI. From a professional perspective, I have led multiple AI initiatives and gained insight into the questions and concerns that senior leaders typically raise regarding LLM capabilities. These experiences will allow me to develop an applied framework that organizations can use to deploy large language models with confidence.</p>
+
+::::

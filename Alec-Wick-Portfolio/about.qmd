@@ -9,9 +9,9 @@ page-layout: full
 :::: {.about-text}
 ### Data Science Internship
 
-<p>During my junior and senior years at Doane University, I had the privilege of working as an intern at CATCH Intelligence, a Data Science consulting firm based in Omaha, Nebraska. This experience allowed me to deepen my understanding of applied statistics and programming, and it was where I first began using Python and R in a professional setting. </p>
+<p>During my junior and senior years at Doane University, I had the privilege of working as an intern at <a href="https://catchintelligence.com/" target="_blank">CATCH Intelligence</a>, a Data Science consulting firm based in Omaha, Nebraska. This experience allowed me to deepen my understanding of applied statistics and programming, and it was where I first began using Python and R in a professional setting. </p>
 
-<p>While at CATCH Intelligence, I collaborated with a team of Data Scientists to build predictive analyses, tailored dashboards, and engaging presentations. What I enjoyed most about my time at CATCH Intelligence was the opportunity to contribute to developing innovative solutions for clients.</p>
+<p>I spent most of my time learning Python and R concepts and also creating predictive analyses, tailored dashboards, and engaging presentations. After working with this team over the summer, I knew I wanted to pursue a career in data science. What I enjoyed most about my time at CATCH Intelligence was the opportunity to develop valuable solutions for clients.</p>
 ::::
 
 :::: {.about-image}
@@ -27,9 +27,9 @@ page-layout: full
 :::: {.about-text}
 ### Bachelors of Science - Mathematics & Data Analytics
 
-<p> I graduated from Doane University with a Bachelor of Science in Mathematics and Data Analytics and a minor in Software Development. While at Doane, I completed coursework in mathematics and programming, including Linear Algebra, Calculus I–III, Probability, Data Structures and Algorithms, Multivariate Statistics, Foundations of Mathematics, and Abstract Algebra. I was also enrolled in the Hansen Leadership Program, a member and team captain of the cross country and track team and served as secretary for the Alpha Lambda Delta Academic Honor Society. </p>
+<p> I graduated from <a href="https://www.doane.edu/" target="_blank">Doane University</a> with a Bachelor of Science in Mathematics and Data Analytics and a minor in Software Development. While at Doane, I completed coursework in mathematics and programming, including Linear Algebra, Calculus I–III, Probability, Data Structures and Algorithms, Software Engineering, Multivariate Statistics, Foundations of Mathematics, and Abstract Algebra. I was also enrolled in the Hansen Leadership Program, a member and team captain of the cross country and track team and served as secretary for the Alpha Lambda Delta Academic Honor Society. </p>
 
-<p> One of my favorite memories at Doane was being awarded the Jim Johnson Mathematics Award, an annual honor presented to a mathematics student who exhibits tenacity, a love of mathematics, and helpfulness toward others. I finished my degree with a capstone project that involved conducting an exploratory data analysis using data from the Omaha Police Department.</p>
+<p> One of my favorite memories at Doane was being awarded the Jim Johnson Mathematics Award, an annual honor presented to a mathematics student who exhibits tenacity, a love of mathematics, and helpfulness toward others. I truly enjoyed being a Mathematics major and learned a lot about working with others, pushing through adversity, and problem solving. I finished my degree with a capstone project that involved conducting an exploratory data analysis using data from the Omaha Police Department.</p>
 
 ::::
 ::::
@@ -38,9 +38,11 @@ page-layout: full
 :::: {.about-text}
 ### Data Scientist at HDR
 
-<p> After graduating from Doane University, I joined HDR to contribute to enterprise data and AI initiatives. In my current role as a Data Scientist, I partner across the organization with internal and client-facing teams. </p>
+<p> After graduating from Doane University, I joined <a href="https://www.hdrinc.com/" target="_blank">HDR</a> to contribute to enterprise data and AI initiatives. In my current role as a Data Scientist, I partner across the organization with internal and client-facing teams. </p>
 
-<p> This past summer, I released an innovative company-wide marketing tool that leverages our cloud-based enterprise data platform and large language models. The tool generates employee biographies that use employee information from our enterprise data platform combined with creative prompt engineering. The marketing staff use it to assist in adding employee biographies to client proposals. The launch was very successful, with more than 350 users and over 5,000 uses within the first six months. I also had the opportunity to present the tool to HDR’s executive leadership team, and it was mentioned during the company’s annual meeting, which was live-streamed to more than 15,000 employees worldwide.</p>
+<p> When I first started this role, I worked on an exciting time series and classification project that had been requested by the leadership team for several years. I trained a time series model and classification model that improved our sales forecast and predicted whether we would win potential projects. These models were moved into production and are utilized by the finance teams for forecasting and for evaluating opportunities. </p>
+
+<p> This past summer, I released a company-wide marketing tool that leverages our enterprise data platform and large language models. The tool generates employee biographies using employee information combined with creative prompt engineering, which the marketing staff use to add biographies to client proposals. The launch was very successful, with more than 350 users and over 5,000 uses within the first six months. I also had the opportunity to present the tool to HDR's executive leadership team.</p>
 
 ::::
 :::: {.about-image}
@@ -55,7 +57,7 @@ page-layout: full
 :::: {.about-text}
 ### Master of Science - Data Science
 
-<p> I graduated from the University of Nebraska Omaha with a master’s degree in data science. The program emphasizes the applied use of artificial intelligence and machine learning across industries such as business, finance, engineering, and healthcare. </p>
+<p> I graduated from the <a href="https://www.unomaha.edu/academic-programs/graduate-degrees/data-science-ms.php" target="_blank">University of Nebraska Omaha</a> with a master's degree in data science. The program emphasizes the applied use of artificial intelligence and machine learning across industries such as business, finance, engineering, and healthcare. </p>
 <p> One of the most impactful courses I took was Research in Management Information Systems. Prior to this course, a lot of my research had clean data that was already properly surveyed and collected before my analysis. This class provided an in-depth understanding of what it takes to conduct high quality and statistically based research. I conducted a study examining the factors that influence an individual’s trust in artificial intelligence. This required careful attention to survey design and sampling to produce valid results. The research course, along with my capstone and additional data science courses, has prepared and inspired me to pursue research at the doctoral level. </p>
 
 ::::

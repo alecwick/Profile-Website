@@ -3,7 +3,7 @@ title: "Research"
 page-layout: full
 ---
 
-:::: {.about-section}
+:::: {.about-section .research-section}
 
 :::: {.about-row}
 :::: {.about-text}
@@ -20,6 +20,22 @@ page-layout: full
 ![](AI.jpg)
 ::::
 
+::::
+
+:::: {.about-row .reverse}
+:::: {.about-image}
+![](Delta.jpg)
+::::
+:::: {.about-text}
+
+
+### Predicting Flight Delay
+
+<p>Flight delays cost airlines billions of dollars annually and cause significant inconvenience for travelers. This project applies machine learning techniques to predict flight delays using historical flight data, weather conditions, and plane specifications. By identifying key factors that contribute to delays, airlines can optimize scheduling and improve operational efficiency.</p>
+
+<p><a href="https://raw.githubusercontent.com/alecwick/Predicting-Flight-Delay/main/Predicting%20Flight%20Delay.pdf" target="_blank">Download Report</a></p>
+
+::::
 ::::
 
 :::: {.about-row .reverse}
